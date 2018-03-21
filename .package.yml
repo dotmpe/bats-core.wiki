@@ -1,0 +1,11 @@
+- main: bats-core-wiki
+  id: bats-core-wiki
+  version: 0.4.0-bvb5 # bats-core-wiki
+  scripts:
+    init:
+      - htd package update
+      - htd package remotes-init
+      - vc regenerate
+  repositories:
+    core: git@github.com:bats-core/bats-core.wiki.git
+    origin: git@github.com:bvberkum/bats-core.wiki.git
