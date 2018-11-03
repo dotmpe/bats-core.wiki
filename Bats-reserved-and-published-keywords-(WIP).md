@@ -82,4 +82,35 @@ bats-core
 
   bats-preprocess
     bats_encode_test_name()
+
+```
+
+Other keywords: variables:
+```sh
+$PATH
+$PWD
+```
+
+Other keywords: internal variables:
+```sh
+$CI
+$OLDPWD
+
+$arg
+$arguments
+$cmd
+$command
+$dirname
+$file
+$filename
+$filenames
+$flags
+$line
+$option
+$path
+$pretty
+$recursive
+$result
+$suite_filename
+
 ```
