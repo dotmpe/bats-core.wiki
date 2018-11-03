@@ -4,5 +4,3 @@ Bats is the Bash Automated Testing System, a TAP-compliant testing framework for
 Use the sidebar to find your way on the wiki. There are a few places though
 where we can need a bit of help, so please bear with us.
 
-For a complete list of pages use the Pages sidebar on GitHub, or clone this wiki
-locally.
