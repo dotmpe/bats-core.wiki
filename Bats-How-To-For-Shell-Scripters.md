@@ -1,28 +1,31 @@
-# BATS How-To For Shell Scripters
+# Bats How-To For Shell Scripters
 
-This applies to 0.4.0 at least.
+This document explains how Bats provides for a testing framework, how to look
+at the tests you are writing, and get meaningfull reports. It is meant as a
+quick-start compendium to the official README.
 
+This applied to 0.4.0 at least.
 
 ## Basics
 
-The simplest unit test runs a command line, captures its combined stdout/stderr
+The simplest shell test runs a command line, captures its combined stdout/stderr
 streams and tracks its return status. The result of the command does not matter,
 as long as it not melted down the local system. 
 
-This is what the ``run`` function is provided for, and with it we can verify
-our command (or function) 'behaved' as expected. For example like this:
-```
+This is Bats ``run``. With it we can verify our command (or function) 'behaved'
+as expected. For example like this:
+```shell
 run command -o --option args...
 test $status -eq 0 -a ${#lines[@]} -eq 0
 ```
 
 The above should look familiar to anyone able to read Bourne shell. The only
-thing new is the ``run`` function where the BATS magic happens. In fact, a
-BATS test-suite file is entirely Bash syntax. Except for the test declarations,
+thing new is the ``run`` function where the Bats magic happens. In fact, a
+Bats test-suite file is entirely Bash syntax. Except for the test declarations,
 which are special lines transformed to Bash function names before execution.
 
-A BATS test-suite basicly looks like this:
-```
+A Bats test-suite basicly looks like this:
+```bats
 
 # Bash script here...
 
@@ -36,7 +39,7 @@ A BATS test-suite basicly looks like this:
 
 ```
 You can see how the middle script will end up as a shell-function body. Also
-as expected several of these BATS test cases can be put into a file--as long
+as expected several of these Bats test cases can be put into a file--as long
 as their descriptions (function names) are unique.
 
 XXX: New elements are `load`, `setup`, `teardown`, ... listed [[reserved kw here]]
@@ -47,19 +50,19 @@ XXX: These builtins should be avoided unless ....
 Lets get back the most important element of our test case, the assertions. Beign
 in shell we can use any true/false command expression to pass or fail a test-case
 respectively.
-```
+```shell
 test $status -eq 0 -a ${#lines[@]} -eq 0
 test $status -ne 0 -a ${#lines[@]} -gt 0
 ```
 These two lines are not so much readable, but still understandable shell.
 Maybe ``test-ok-empty`` and ``test-not-ok-nonempty`` would have been more
-appropiate or readable. It depends on the scope and context. We've seen BATS
+appropiate or readable. It depends on the scope and context. We've seen Bats
 provides a few builtins. And we can build customized handlers upon those, or 
 new ones in addition.
 
 Being shell script (and having exit-on-error enabled), any scriptline in a test
 case is a test.
-```
+```bash
 eval-x && true || false
 ```
 Ofcourse we will want to keep using ``run``, because it does a little more 
@@ -83,13 +86,13 @@ variable references:
          `test -n "$myvar"' failed
 ```
 
-Here BATS helps a little with a file at ``$BATS_OUT`` (or output
+Here Bats helps a little with a file at ``$BATS_OUT`` (or output
 descriptor #3) that hold diagnostics for a test case. It is discarded normally
 after a successful test, but output if the test-case failed.
 
 The diagnostics end up with combined output of the `setup` and `teardown` hooks
 as well. So, to log additional lines in between:
-```
+```sh
 @test ...
   echo "diag 1" >>"$BATS_OUT"
   echo "diag 2" >&3
@@ -102,7 +105,7 @@ console print like above, or the same put as diagnostic lines in the TAP report.
 Armed with that knowledge, we can choose and write our own style of unit tests.
 We saw any shell goes, as the following very vanilla sh test-case setup should
 point out. This uses no additional helpers, setup or teardown at all:
-```
+```bats
 # Defined elsewhere, ie. myvar.lib.bash
 set_myvar() { myvar="$1" ; }
 
@@ -127,7 +130,7 @@ set_myvar() { myvar="$1" ; }
   test "$myvar" = "expected" || fail "Unexpected: $myvar"
 }
 ```
-Go ahead and run it as BATS script, it is a working testcase.
+Go ahead and run it as Bats script, it is a working testcase.
 And not using even Bash syntax, plain old Bourne shell.
 
 OK. depending on what the function is doing this may not be how to implement
@@ -135,7 +138,7 @@ a test. Also you can get a lot more out of a test-suite by loading helpers as
 single group configuration, and by using setup/teardown.
 
 Here is a better 'harnassed' version without examples:
-```
+```bats
 load helpers
 
 setup()
@@ -162,7 +165,7 @@ teardown()
 Its clear the test line deserves a better solution, like ``assert_equal``
 from [ztombol/bats-assert](1). To get you started, here is a copy of my
 ``test/assert.bash`` that you can use to setup a ``helpers.bash``:
-```
+```bash
 #!/usr/bin/env bash
 
 test -n "$VND_GH_SRC" || VND_GH_SRC=/src/github.com
@@ -196,7 +199,8 @@ My personal issues:
 One quirk in the syntax, that feels hackable are the arguments after the test
 description before the function body. Maybe for storing extra metadata for a pre-
 processor or such:
-```
+```bats
+
 @test "... (Bats-Test-Description) ..." "x..." "..." "...y" {
 
   true # No-where are the strings x..-..y interfering with normal Bats

@@ -1,3 +1,6 @@
+This document briefly lists only exceptional variables, and every prerequisite
+command, function names.
+
 ``bats-core`` consists of a frontend ``bats`` and four plumbing commands.
 
 - bats-exec-suite
@@ -5,7 +8,7 @@
 - bats-format-tap-stream
 - bats-preprocess
 
-All of this depends on only these externals:
+All of this depend on only these externals:
 
   find
   sort
