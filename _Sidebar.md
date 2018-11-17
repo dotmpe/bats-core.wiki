@@ -1,15 +1,15 @@
-## [[Home]]
+#### [[Home]]
 
-### [[Background]]
+##### [[Background]]
 - [OSS using Bats](Projects-Using-Bats)
 - [How it runs tests](Bats-Evaluation-Process)
 
-### [[Guides]]
+##### [[Guides]]
 - [Installation guides](Install)
 - [Syntax highlighting](Syntax-Highlighting)
-- [Docker containerization](Docker-Usage-Examples)
-- [GitHub Syntax](GitHub-Syntax)
-- [Git codebook](Git-CodeBook)
+- [Usage & containerization](Docker-Usage-Examples)
+
+###### [GitHub](GitHub), [GitHub Syntax](GitHub-Syntax), [Git](GIT-Codebook)
 
 ###### Interwiki for Bats ([info](_Colofon))
 

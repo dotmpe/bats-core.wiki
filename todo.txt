@@ -1,0 +1,3 @@
+2018-11-17 TODO: get simple GIT command to find 'owner' (original committer) for wiki page, see ``git show forks/bvb-dev -- GIT-Codebook.md``. @PR
+2018-11-17 TODO: document basherpm @PR
+2018-11-17 TODO: add some quick examples, and setup links/substructure for more. @PR <feature/bats-howto-for-shell-scripters>
