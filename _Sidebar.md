@@ -1,7 +1,24 @@
-Interwiki for Bats
+## [[Home]]
 
-| Refs | Repo | Wiki Docs Repo |
-| ---- | ---- | ---- |
-| core/master | [[/bats-core/bats-core]] | [/bats-core/bats-core] |
-|   forks/bvb-dev | [link](/bvberkum-core/bats-core) | [link](/bvberkum-core/bats-core/wiki)
-| | | |
+### [[Background]]
+- [OSS using Bats](Projects-Using-Bats)
+- [How it runs tests](Bats-Evaluation-Process)
+
+### [[Guides]]
+- [Installation guides](Install)
+- [Syntax highlighting](Syntax-Highlighting)
+- [Docker containerization](Docker-Usage-Examples)
+- [GitHub Syntax](GitHub-Syntax)
+- [Git codebook](Git-CodeBook)
+
+###### Interwiki for Bats ([info](_Colofon))
+
+| Repo | Wiki
+| ---- | ----
+| [core/master](/bats-core/bats-core) | [wiki](/bats-core/bats-core)
+| - [forks/bvb-dev](/bvberkum-core/bats-core) | [wiki](/bvberkum-core/bats-core/wiki)
+
+----
+
+[//]: # "Enter a unique name for your [<user>/<repo>] fork branch to participate,"
+[//]: # "Set it under the upstream the fork intent to follows."

@@ -4,7 +4,7 @@
 # Branch off core as localname for bats-core master
 core/master core
 
-# Setup local master as downstream for core with local package metadata
+# Setup local master (user's main wiki) as downstream for core
 core master false
 
 # Setup upstreams to rebase dev/pr-lines on
