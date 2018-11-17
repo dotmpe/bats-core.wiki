@@ -4,9 +4,10 @@
 # Branch off core as localname for bats-core master
 core/master core
 
-# Setup local master as downstream for core with local package metadata
+# Setup local master as downstream for core with local package metadata for
+# user-wiki (forks)
 core master false
 
-# Setup upstreams to rebase dev/pr-lines on
+# Setup upstreams to rebase dev/pr-lines on; all further work can be done on forks
 master forks/bvb-dev
 core forks/bvb-pr
