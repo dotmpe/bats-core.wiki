@@ -1,0 +1,9 @@
+
+# GITflow rules for Bats wiki fork
+#
+# Branch off core as localname for bats-core master
+core/master core
+
+# Setup local master as downstream for core
+core master false
+
