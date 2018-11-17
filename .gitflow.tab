@@ -10,3 +10,12 @@ core master false
 # Setup upstreams to rebase dev/pr-lines on
 master forks/bvb-dev
 core forks/bvb-pr
+
+#
+# On forks-bvb amend with local downstreams:
+#
+forks/bvb-dev \
+    feature/bats-howto-for-shell-scripters true
+#forks/bvb-dev
+feature/bats-howto-for-shell-scripters \
+    feature/keyword-docs true
