@@ -10,8 +10,10 @@ Getting a PR ready for Wiki takes a bit of fiddling, here is my workflow
   # 2. Test with own wiki
   git br -M master master-tmp && git co -b master && git push origin -f master
 
-  # 3a. Repeat step 1-2.
+  # 3a. Repeat step 1-2 like:
   git co forks/bvb-pr && git br -D master
+  # Hack, hack 
+  git add -u && git ci --amend --no-edit &&
   git co -b master && git push origin -f master
 
   # 3b. Or restore master once PR is done
