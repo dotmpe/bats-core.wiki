@@ -20,7 +20,7 @@ To maintain some semblance of organisation, and also for inter-wiki/repo linking
 [2]: /bats-core/bats-core/tree/master/README.md
 
 [#]: # "Here are some comment styles for you, using the opaque part of a URI-ref"
-[@]: # "to store comments as references with unused reference ID's"
-[']: # ""
+[@]: # "to store comments as references with unused reference ID's."
+[']: # "Compatible with online github at least"
 ["]: # ""
 [//]: # ""
