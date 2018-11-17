@@ -1,22 +1,22 @@
-## [[Home]]
+#### [[Home]]
 
-### [[Background]]
+##### [[Background]]
 - [OSS using Bats](Projects-Using-Bats)
 - [How it runs tests](Bats-Evaluation-Process)
 
-### [[Guides]]
-- [Installation guides](Install)
+##### [[Guides]]
+- [Installation](Install) (Win?/Linux/OSX)
 - [Syntax highlighting](Syntax-Highlighting)
-- [Docker containerization](Docker-Usage-Examples)
-- [GitHub Syntax](GitHub-Syntax)
-- [Git codebook](Git-CodeBook)
+- [Usage & containerization](Docker-Usage-Examples)
+
+###### [GitHub](GitHub), [GitHub Syntax](GitHub-Syntax), [Git](GIT-Codebook)
 
 ###### Interwiki for Bats ([info](_Colofon))
 
 | Repo | Wiki
 | ---- | ----
-| [core/master](/bats-core/bats-core) | [wiki](/bats-core/bats-core)
-| - [forks/bvb-dev](/bvberkum-core/bats-core) | [wiki](/bvberkum-core/bats-core/wiki)
+| [core/master](/bats-core/bats-core) | [wiki](/bats-core/bats-core/wiki)
+| - [forks/bvb-dev](/bvberkum/bats-core) | [wiki](/bvberkum/bats-core/wiki)
 
 ----
 
