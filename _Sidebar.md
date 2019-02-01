@@ -11,7 +11,7 @@
 
 ###### [GitHub](GitHub), [GitHub Syntax](GitHub-Syntax), [Git](GIT-Codebook)
 
-###### Interwiki for Bats ([info](_Colofon))
+###### Interwiki for Bats ([[About]])
 
 | Repo | Wiki
 | ---- | ----
