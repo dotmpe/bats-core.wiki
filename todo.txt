@@ -1,0 +1,1 @@
+2018-11-17 TODO: add some quick examples, and setup links/substructure for more. @PR <feature/bats-howto-for-shell-scripters>

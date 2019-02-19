@@ -1,0 +1,12 @@
+
+# GITflow rules for Bats wiki fork
+#
+# Branch off core as localname for bats-core master
+core/master core
+
+# Setup local master (user's main wiki) as downstream for core
+core master false
+
+# Example from bvberkum/bats-core for dev/PR-lines:
+#master forks/<handle>-dev
+#core forks/<handle>-pr
