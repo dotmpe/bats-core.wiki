@@ -4,7 +4,8 @@ The main Bats README functions as guide and manual, while there are built-in
 manuals as well. There is one wiki master, but also one edition for each
 user fork repository. And many more branches for 'offline' work on documentation.
 
-Please mind `.githooks` rules:
+Please mind `.githooks` rules, install icefox/git-hooks and then in the checkout
+run:
 ```
 git hooks install
 ```

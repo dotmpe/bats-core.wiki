@@ -70,11 +70,10 @@ rm -rf ./bats-core-master
 ## Mac OSX
 
 Bats is available for Mac OSX using brew. 
-If you don’t have brew already, discover it and install it [here](http://brew.sh).
-
+If you don’t have brew already, discover and install it [from here](http://brew.sh).
 
 ```
-brew install bats
+brew install bats-core
 ```
 
 ## Installation with [bpkg](https://github.com/bpkg/bpkg)
@@ -82,3 +81,11 @@ brew install bats
 ```bash
 $ bpkg install -g sstephenson/bats
 ```
+
+## [Basher](/basherpm/basher)
+
+```
+basher install bats-core/bats-core
+```
+
+Which installs the GIT master version. To be able to check out other versions, add this before the command: ``BASHER_FULL_CLONE=true``

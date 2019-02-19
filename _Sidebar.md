@@ -5,7 +5,7 @@
 - [How it runs tests](Bats-Evaluation-Process)
 
 ##### [[Guides]]
-- [Installation](Install) (Win?/Linux/OSX)
+- [Installation](Install)
 - [Syntax highlighting](Syntax-Highlighting)
 - [Usage & containerization](Docker-Usage-Examples)
 
